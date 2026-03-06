@@ -1,0 +1,17 @@
+body{
+    padding: 190px;
+    background-color: #bd150c;
+}
+
+h2{
+   height: 25px;
+   color: #ffff;
+   align-items: center;
+   justify-content: space-between;
+   flex-direction: row;
+}
+
+button{
+   padding: 30px;
+   
+}
